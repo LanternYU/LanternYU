@@ -1,10 +1,19 @@
-- 👋 Hi, I’m @LanternYU
-- 👀 I’m interested in the whole world
-- 🌱 I’m currently learning c++ and python
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Zhenglong Yu · 于正龙
 
-<!---
-LanternYU/LanternYU is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[Research portfolio](https://lanternyu.github.io/) · [CV (PDF)](https://lanternyu.github.io/Zhenglong-Yu-CV.pdf) · [lanternyua@gmail.com](mailto:lanternyua@gmail.com)
+
+I'm a master's student in Intelligent Science and Technology at Beijing University of Civil Engineering and Architecture. I build 3D reconstructions of urban streets for driving simulation.
+
+**How can we tell if a reconstructed road is accurate between LiDAR samples?** That's the question behind my work on 3D Gaussian Splatting and geometric evaluation.
+
+## Selected research
+
+### [Urban Scene Reconstruction with 3D Gaussian Splatting](https://lanternyu.github.io/urban.html)
+
+I reimplemented three components of [WildCity](https://github.com/han-xiangyu/Wild-City) in PyTorch and gsplat — camera rig refinement, sky rendering and ground regularization. I then added LiDAR depth supervision and trained a single Gaussian field on six camera streams.
+
+The project page lets you explore the scene and compare depth errors across **600 held-out views**. A blended local model still had lower road depth error than my single field.
+
+### [What Happens Between LiDAR Samples?](https://lanternyu.github.io/depth.html)
+
+I align camera rays and vary Gaussian opacity to study where predicted road depth changes. The aim is to find errors that a score computed only at measured points can miss.
